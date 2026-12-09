@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--teal:#246266;--green:#256a45;--lime:#8ecc39;--bright:#c0f209}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(135deg,#163f42 0%,#246266 48%,#256a45 100%);color:#fff;font-family:Inter,system-ui,sans-serif}
+.brand-kicker{font-size:.72rem;letter-spacing:.18em;color:#c0f209;font-weight:700;margin-bottom:.45rem}
+.panel{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.16);border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.12);backdrop-filter:blur(8px)}
+.clock-panel{padding:clamp(1.5rem,4vw,3rem);background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.06))}
+.clock-display{font-size:clamp(3.5rem,10vw,7.5rem);font-weight:800;letter-spacing:-.06em;line-height:1.15;font-variant-numeric:tabular-nums}
+.countdown{font-size:clamp(2rem,5vw,3.5rem);font-weight:700;color:var(--bright);font-variant-numeric:tabular-nums}
+.date-panel{padding:2rem;background:rgba(10,45,42,.30)}
+.location-pill{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:.4rem .8rem;font-size:.8rem}
+.prayer-card{height:100%;padding:1.15rem;border-radius:17px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);transition:.2s}
+.prayer-card.active{background:#c0f209;color:#173f37;border-color:#c0f209;transform:translateY(-3px)}
+.prayer-card.active .prayer-time,.prayer-card.active .prayer-caption{color:#173f37}
+.prayer-name{font-size:1rem;font-weight:600}
+.prayer-time{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;font-variant-numeric:tabular-nums}
+.prayer-caption{font-size:.75rem;color:rgba(255,255,255,.65)}
+@media(max-width:576px){header h1{font-size:1.25rem}.clock-display{font-size:3.6rem}.panel{border-radius:17px}}
